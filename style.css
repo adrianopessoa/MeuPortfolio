@@ -234,15 +234,57 @@ main {
     overflow-wrap: anywhere;
 }
 
-.projetos__nome,
-.contatos__rotulo {
+.projetos__nome {
     font-weight: 600;
     color: var(--cor-texto1);
 }
 
-.projetos a,
-.contatos a {
+.projetos a {
     font-style: italic;
+}
+
+/* Contatos em botões arrendondados */
+.contatos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+ 
+.contatos li {
+    flex: 1 1 11rem;
+}
+ 
+.contatos a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9rem;
+    height: 3.5rem;
+    padding: 0 1.5rem;
+    border: 1px solid var(--cor-secundaria);
+    border-radius: 999px;
+    font-style: italic;
+    color: var(--cor-texto2);
+    transition: border-color 0.2s, color 0.2s;
+}
+ 
+.contatos svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    flex-shrink: 0;
+    color: var(--cor-texto1);
+    transition: color 0.2s;
+}
+ 
+.contatos a:hover,
+.contatos a:focus-visible {
+    border-color: var(--cor-texto3);
+    color: var(--cor-texto3);
+}
+ 
+.contatos a:hover svg,
+.contatos a:focus-visible svg {
+    color: var(--cor-texto3);
 }
 
 /* ---------- Rodapé ---------- */
