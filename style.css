@@ -143,6 +143,9 @@ main {
 }
 
 .saudacao {
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "calt" 0;
+    letter-spacing: 0.08em;
     font-family: var(--fonte-titulo);
     font-size: 1.1rem;
     color: var(--cor-texto3);
