@@ -1,0 +1,261 @@
+:root {
+    --cor-primaria: #121212;
+    --cor-secundaria: #3d3d3d;
+    --cor-texto1: #f5f5f5;
+    --cor-texto2: #a6a6a6;
+    --cor-texto3: #03A062;
+
+    --fonte-titulo: "Fira Code", monospace;
+    --fonte-texto: "Open Sans", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+body {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto2);
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+a {
+    color: var(--cor-texto2);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: var(--cor-texto3);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--cor-texto3);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ---------- Cabeçalho ---------- */
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 1rem 2rem;
+    background-color: var(--cor-primaria);
+    border-bottom: 1px solid var(--cor-secundaria);
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.3;
+    color: var(--cor-texto3);
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+}
+
+.menu a {
+    font-family: var(--fonte-titulo);
+    font-size: 1.15rem;
+    color: var(--cor-texto2);
+}
+
+.menu a:hover {
+    color: var(--cor-texto3);
+}
+
+/* ---------- Conteúdo principal ---------- */
+main {
+    max-width: 62rem;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* ---------- Apresentação ---------- */
+.apresentacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 4rem 0 3rem;
+}
+
+.saudacao {
+    font-family: var(--fonte-titulo);
+    font-size: 1.1rem;
+    color: var(--cor-texto3);
+    margin-bottom: 0.5rem;
+}
+
+.apresentacao h1 {
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    font-size: clamp(2.2rem, 6vw, 3.2rem);
+    line-height: 1.15;
+    color: var(--cor-texto1);
+}
+
+.apresentacao h2 {
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    font-size: 1.4rem;
+    color: var(--cor-texto2);
+    margin-top: 0.75rem;
+}
+
+.chamada {
+    margin-top: 0.5rem;
+    font-style: italic;
+    max-width: 34rem;
+}
+
+.apresentacao__foto {
+    flex-shrink: 0;
+}
+
+.apresentacao__foto img {
+    display: block;
+    width: clamp(160px, 24vw, 260px);
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 50%;
+    border: 4px solid var(--cor-texto3);
+    box-shadow: 0 0 0 8px var(--cor-secundaria);
+}
+
+/* ---------- Seções ---------- */
+.secao {
+    padding: 2.5rem 0;
+    max-width: 44rem;
+}
+
+.secao__titulo {
+    font-family: var(--fonte-titulo);
+    font-weight: 600;
+    font-size: 1.6rem;
+    color: var(--cor-texto2);
+    margin-bottom: 0.75rem;
+}
+
+.secao p {
+    max-width: 42rem;
+}
+
+/* Habilidades */
+.habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.habilidades li {
+    padding: 0.25rem 0.9rem;
+    border: 1px solid var(--cor-secundaria);
+    border-radius: 4px;
+    color: var(--cor-texto1);
+    font-size: 0.95rem;
+}
+
+/* Projetos e contatos */
+.projetos,
+.contatos {
+    display: grid;
+    gap: 1.1rem;
+}
+
+.projetos li,
+.contatos li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    overflow-wrap: anywhere;
+}
+
+.projetos__nome,
+.contatos__rotulo {
+    font-weight: 600;
+    color: var(--cor-texto1);
+}
+
+.projetos a,
+.contatos a {
+    font-style: italic;
+}
+
+/* ---------- Rodapé ---------- */
+.rodape {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem 3rem;
+    margin-top: 3rem;
+    padding: 1.5rem 2rem;
+    border-top: 1px solid var(--cor-secundaria);
+    font-family: var(--fonte-titulo);
+    font-size: 0.8rem;
+    color: var(--cor-texto2);
+}
+
+.menu--rodape a {
+    font-size: 0.85rem;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 720px) {
+    .cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        padding: 0.9rem 1.25rem;
+    }
+
+    .menu a {
+        font-size: 1rem;
+    }
+
+    main {
+        padding: 0 1.25rem;
+    }
+
+    .apresentacao {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 1.75rem;
+        padding-top: 2.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    a {
+        transition: none;
+    }
+}
