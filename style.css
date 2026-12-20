@@ -55,7 +55,8 @@ ul {
     position: sticky;
     top: 0;
     z-index: 10;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
     gap: 3rem;
     padding: 1rem 2rem;
@@ -64,6 +65,7 @@ ul {
 }
 
 .logo {
+    justify-self: start;
     font-family: var(--fonte-titulo);
     font-weight: 500;
     font-size: 1rem;
