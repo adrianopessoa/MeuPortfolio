@@ -223,27 +223,89 @@ main {
 }
 
 /* Projetos e contatos */
-.projetos,
-.contatos {
+/* Projetos com prévia */
+.projetos {
     display: grid;
-    gap: 1.1rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
 }
-
-.projetos li,
-.contatos li {
+ 
+.projeto {
     display: flex;
     flex-direction: column;
-    gap: 0.1rem;
-    overflow-wrap: anywhere;
+    overflow: hidden;
+    border: 1px solid var(--cor-secundaria);
+    border-radius: 12px;
+    background-color: #181818;
+    transition: border-color 0.2s;
+}
+ 
+.projeto:hover,
+.projeto:focus-within {
+    border-color: var(--cor-texto3);
+}
+ 
+.projeto--destaque {
+    grid-column: 1 / -1;
+}
+ 
+.projeto__imagem {
+    display: block;
+    padding: 0.75rem 0.75rem 0;
+}
+ 
+.projeto__imagem img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: left top;
+    border-radius: 12px;
 }
 
-.projetos__nome {
-    font-weight: 600;
+ 
+/* Telas do app mobile lado a lado */
+.projeto__telas {
+    display: flex;
+    justify-content: center;
+    padding: 1.25rem 1.25rem 0.5rem;
+}
+ 
+.projeto__telas img {
+    display: block;
+    width: 100%;
+    max-width: 32.5rem;
+    height: auto;
+}
+ 
+.projeto__info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.9rem 1.25rem 1.25rem;
+}
+ 
+.projeto__nome {
+    font-family: var(--fonte-titulo);
+    font-weight: 500;
+    font-size: 1.1rem;
     color: var(--cor-texto1);
 }
-
-.projetos a {
-    font-style: italic;
+ 
+.projeto__info p {
+    font-size: 0.95rem;
+}
+ 
+.projeto__info a {
+    align-self: flex-start;
+    margin-top: 0.4rem;
+    font-family: var(--fonte-titulo);
+    font-size: 0.85rem;
+    color: var(--cor-texto3);
+}
+ 
+.projeto__info a:hover {
+    text-decoration: underline;
 }
 
 /* Contatos em botões arrendondados */
