@@ -370,10 +370,6 @@ main {
     color: var(--cor-texto2);
 }
 
-.menu--rodape a {
-    font-size: 0.85rem;
-}
-
 /* ---------- Responsivo ---------- */
 @media (max-width: 720px) {
     .cabecalho {
