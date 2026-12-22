@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Adriano Pessoa, estudante de programação Full Stack.">
     <script src="matrix.js" async></script>
     <title>Adriano Pessoa | Programador Full Stack</title>
 
@@ -29,19 +28,19 @@
 
     <main>
         <section class="apresentacao" id="inicio">
-            <div class="apresentacao__texto">
+            <div class="apresentacao-texto">
                 <p class="saudacao">&lt; Olá, eu sou /&gt;</p>
                 <h1>Adriano Pessoa</h1>
                 <h2>Estudante Programação Full Stack</h2>
                 <p class="chamada">Em busca da primeira oportunidade como programador Full Stack.</p>
             </div>
-            <figure class="apresentacao__foto">
+            <figure class="apresentacao-foto">
                 <img src="img/adriano.png" alt="Foto de Adriano Pessoa">
             </figure>
         </section>
 
         <section class="secao" id="sobre">
-            <h2 class="secao__titulo">Sobre mim</h2>
+            <h2 class="secao-titulo">Sobre mim</h2>
             <p>
                 Sou estudante  de programação Full Stack e tenho paixão por unir funcionalidade e design.
                 Sou organizado, focado, atento a detalhes e gosto de resolver problemas.
@@ -50,57 +49,47 @@
         </section>
 
         <section class="secao" id="habilidades">
-            <h2 class="secao__titulo">Habilidades</h2>
+            <h2 class="secao-titulo">Habilidades</h2>
             <ul class="habilidades">
                 <li>Lógica de Programação</li>
                 <li>Python</li>
                 <li>Django Básico</li>
-                <li>HTML</li>
                 <li>JavaScript Básico</li>
             </ul>
         </section>
 
         <section class="secao" id="projetos">
-            <h2 class="secao__titulo">Projetos</h2>
+            <h2 class="secao-titulo">Projetos</h2>
             <ul class="projetos">
-                <li class="projeto projeto--destaque">
-                    <div class="projeto__telas">
-                        <img src="img/seulavajato.webp" alt="Seu Lava Jato: telas do app mobile com agendamento ativo, fila de operação da equipe e conta do cliente" width="1222" height="828" loading="lazy">
-                    </div>
-                    <div class="projeto__info">
-                        <h3 class="projeto__nome">Seu Lava Jato</h3>
-                        <p>Protótipo de Front-end do app mobile: agendamento, fila de operação da equipe de um lava jato.</p>
-                        <a href="https://claude.ai/artifact/Xpg78pC5ZRBDoSCHbXiah8" target="_blank" rel="noopener">Ver projeto</a>
-                    </div>
-                </li>
-                <li class="projeto">
-                    <div class="projeto__imagem">
-                        <img src="img/meusite.png" alt="Meu primeiro site: página com menu e lista do que estou aprendendo" loading="lazy">
-                    </div>
-                    <div class="projeto__info">
-                        <h3 class="projeto__nome">Meu primeiro site</h3>
-                        <p>Site para prática dos conhecimentos adquiridos sobre Django.</p>
-                        <a href="https://github.com/adrianopessoa/MeuSite" target="_blank" rel="noopener">Ver no GitHub</a>
-                    </div>
-                </li>
-                <li class="projeto">
-                    <div class="projeto__imagem">
-                        <img src="img/devcafe.png" alt="Dev Café: página de uma cafeteria com cardápio" loading="lazy">
-                    </div>
-                    <div class="projeto__info">
-                        <h3 class="projeto__nome">Site cafeteria Dev Café</h3>
+                <li class="projeto projeto-destaque">
+                    <div class="projeto-info">
+                        <h3 class="projeto-nome">Site cafeteria Dev Café</h3>
                         <p>Site de uma cafeteria com cardápio, para exercitar os conhecimentos sobre HTML e JavaScript.</p>
-                        <a href="https://github.com/adrianopessoa/devcafe" target="_blank" rel="noopener">Ver no GitHub</a>
+                        <a href="https://github.com/adrianopessoa/devcafe" target="_blank">Ver no GitHub</a>
+                    </div>
+                </li>
+                <li class="projeto">
+                    <div class="projeto-info">
+                        <h3 class="projeto-nome">Meu primeiro site</h3>
+                        <p>Site para prática dos conhecimentos adquiridos sobre Django.</p>
+                        <a href="https://github.com/adrianopessoa/MeuSite" target="_blank">Ver no GitHub</a>
+                    </div>
+                </li>
+                <li class="projeto">
+                    <div class="projeto-info">
+                        <h3 class="projeto-nome">Seu Lava Jato</h3>
+                        <p>Protótipo de Front-end do app mobile de agendamento e fila de operação da equipe de um lava jato.</p>
+                        <a href="https://claude.ai/artifact/Xpg78pC5ZRBDoSCHbXiah8" target="_blank">Ver projeto</a>
                     </div>
                 </li>
             </ul>
         </section>
 
         <section class="secao" id="contatos">
-            <h2 class="secao__titulo">Contatos</h2>
+            <h2 class="secao-titulo">Contatos</h2>
             <ul class="contatos">
                 <li>
-                    <a href="https://www.linkedin.com/in/adriano-pessoa-da-silva-011067448" target="_blank" rel="noopener">
+                    <a href="https://www.linkedin.com/in/adriano-pessoa-da-silva-011067448" target="_blank">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2.5" y="9" width="4" height="12"/><circle cx="4.5" cy="4.5" r="2.3"/><path d="M9.5 9h3.8v1.7c.6-1.1 1.9-2 3.8-2 3.7 0 4.4 2.4 4.4 5.6V21h-4v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V21h-3.9z"/></svg>
                         <span>Linkedin</span>
                     </a>
@@ -112,7 +101,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="https://github.com/adrianopessoa" target="_blank" rel="noopener">
+                    <a href="https://github.com/adrianopessoa" target="_blank">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
                         <span>GitHub</span>
                     </a>
@@ -123,15 +112,8 @@
 
     <footer class="rodape">
         <p>&copy; 2026 Adriano Pessoa. Todos os direitos reservados, o código fonte desse site pode ser encontrado 
-            <a href="https://github.com/adrianopessoa/MeuPortfolio" target="_blank" rel="noopener">aqui</a>.
+            <a href="https://github.com/adrianopessoa/MeuPortfolio" target="_blank">aqui</a>.
         </p>
-        <!--<nav class="menu menu--rodape" aria-label="Menu do rodapé">
-            <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#habilidades">Habilidades</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#contatos">Contatos</a>
-        </nav>-->
     </footer>
 </body>
 </html>

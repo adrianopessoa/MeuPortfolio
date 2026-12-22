@@ -1,3 +1,9 @@
+/*
+ * Efeito Matrix nas laterais da página.
+ * Baseado em https://github.com/Bladedragonx/Matrixeffect
+ * Adaptado para: duas telas (esquerda e direita)
+ */
+
 const canvases = document.querySelectorAll('.matrix');
 
 const criarAnimacaoMatrix = (canvas) => {
